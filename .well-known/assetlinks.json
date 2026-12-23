@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.iyussidikakbar27_arch.portal",
+      "sha256_cert_fingerprints": [
+        "F4:66:B2:E4:1B:63:B7:DB:B4:26:98:1F:84:ED:6F:D5:25:18:D2:85:A3:D0:58:28:CF:AF:87:74:F6:26:8B:B4"
+      ]
+    }
+  }
+]
